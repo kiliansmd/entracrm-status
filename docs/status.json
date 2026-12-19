@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T15:01:31.400Z",
+  "generatedAt": "2026-12-19T15:12:19.726Z",
   "scope": "public-web-reachability",
   "services": [
     {
       "id": "mdb",
       "state": "reachable",
-      "checkedAt": "2026-12-19T15:01:31.375Z"
+      "checkedAt": "2026-12-19T15:12:19.726Z"
     },
     {
       "id": "klimafaktur",
       "state": "reachable",
-      "checkedAt": "2026-12-19T15:01:31.399Z"
+      "checkedAt": "2026-12-19T15:12:19.076Z"
     }
   ]
 }
